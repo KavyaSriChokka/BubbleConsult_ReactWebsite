@@ -1,0 +1,134 @@
+.testimonials{
+    background:#ffffff;
+    padding:80px 60px;
+    font-family:'Poppins',sans-serif;
+}
+
+.section-title {
+    text-align:center;
+    font-size:48px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:50px;
+}
+
+.testimonial-container{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+/* Left Graphic */
+.testimonial-left{
+    width:40%;
+    display:flex;
+    justify-content:center;
+}
+
+.thumb-image{
+    width:400px;
+    height:auto;
+    object-fit:contain;
+}
+
+/* Right Content Carousel Layout */
+.testimonial-right{
+    width:60%;
+}
+
+.slider-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    max-width: 750px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.testimonial-card{
+    background:#0a52a3; /* Flat dynamic medium blue color matching your upload */
+    color:#ffffff;
+    border-radius:12px;
+    padding:40px 50px;
+    flex: 1;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+    position: relative;
+}
+
+.testimonial-card p{
+    font-size:16px;
+    line-height:1.8;
+    margin-bottom:25px;
+    font-weight: 400;
+}
+
+.testimonial-card h4{
+    text-align:right;
+    font-size:16px;
+    font-weight:600;
+}
+
+/* Functional Slide Action Controls */
+.arrow-btn {
+    background: #0a52a3; /* Soft translucent matching blue background accents */
+    color: #ffffff;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s ease, transform 0.2s ease;
+    z-index: 5;
+    user-select: none;
+}
+
+.arrow-btn:hover {
+    background: #2563eb;
+    transform: scale(1.05);
+}
+
+/* --- Mobile Layout Viewport (Max 768px) --- */
+@media (max-width: 768px) {
+    .testimonials {
+        padding: 40px 20px;
+    }
+
+    .section-title {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .testimonial-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .testimonial-left,
+    .testimonial-right {
+        width: 100%;
+    }
+
+    .thumb-image {
+        width: 180px;
+    }
+
+    .slider-wrapper {
+        gap: 10px;
+    }
+
+    .testimonial-card {
+        padding: 25px 20px;
+    }
+
+    .testimonial-card p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}

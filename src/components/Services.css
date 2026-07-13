@@ -1,0 +1,173 @@
+.services{
+    background:#f3f1ee;
+    padding:80px 60px;
+}
+
+
+.services h2{
+    text-align:center;
+    font-family:'Poppins',sans-serif;
+    font-size:42px;
+    font-weight:500;
+    margin-bottom:50px;
+}
+
+
+.services-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+
+.service-card{
+    background:#fff;
+    padding:35px;
+    border-radius:12px;
+    display:flex;
+    align-items:flex-start;
+    gap:25px;
+    transition:.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+.service-card:hover{
+    transform:translateY(-5px);
+}
+
+
+.service-card img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    flex-shrink:0;
+}
+
+
+.service-content{
+    flex:1;
+}
+
+
+.service-content h3{
+    font-family:'Poppins',sans-serif;
+    font-size:22px;
+    font-weight:600;
+    margin:0 0 15px;
+    color:#222;
+}
+
+
+.service-content p{
+    font-family:'Poppins',sans-serif;
+    font-size:15px;
+    color:#666;
+    line-height:1.8;
+    margin:0 0 20px;
+}
+
+
+.more-info{
+    text-decoration:none;
+    color:#1d5db8;
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    font-size:15px;
+}
+
+
+.arrow{
+    margin-left:8px;
+    font-size:18px;
+}
+
+
+/* --- Mobile Layout Viewport (Max 768px) --- */
+@media (max-width: 768px) {
+    .services {
+        padding: 40px 16px; /* Balanced margins to prevent edge clamping */
+        background-color: #f8f9fa; /* Matches the clean white/grey contrast of the mockup */
+    }
+
+    .services h2 {
+        font-size: 24px; /* Matches the clean section heading hierarchy */
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 30px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr; /* Stacks cards cleanly into a single vertical sequence */
+        gap: 16px; /* Tight, modern card separation matching the visual layout */
+    }
+
+    .service-card {
+        flex-direction: row; /* Overrides column layout; keeps icons side-by-side with text exactly like the image */
+        align-items: flex-start; 
+        gap: 16px;
+        padding: 24px 20px;
+        background: #ffffff;
+        border: 1px solid #eaeaea; /* Light crisp borders matching the card design in the screenshot */
+        border-radius: 4px; /* Semi-flat corners matching the mockup */
+        box-shadow: none; /* Flattens depth for a clean flat UI look */
+    }
+    
+    .service-card:hover {
+        transform: none; /* Removes desktop translation shifts on touchscreens */
+    }
+
+    .service-card img {
+        width: 36px; /* Proportional scaling down for the service indicators */
+        height: 36px;
+    }
+
+    .service-content h3 {
+        font-size: 14px; /* Clean, compact uppercase header sizing */
+        font-weight: 600;
+        margin: 0 0 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .service-content p {
+        font-size: 13px;
+        line-height: 1.6;
+        color: #666666;
+        margin: 0 0 12px;
+    }
+
+    .more-info{
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+
+    color: #1d5db8;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.more-info:hover{
+    color: #1e63b6;
+}
+
+.more-info:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+    .arrow {
+        margin-left: 0;
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,99 @@
+/* Brands Section */
+
+.brands{
+    background-color: #f3f1ee;
+    padding: 40px 60px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+}
+
+/* Left Side */
+
+.brands-title{
+    padding-right: 40px;
+    border-right: 1px solid #bdbdbd;
+}
+
+.brands-title h3{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #444;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Right Side */
+
+.brands-logos{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+    margin-left: 40px;
+    gap: 50px;
+}
+
+/* Logo Images */
+
+.brands-logos img{
+    height:60px;
+    width:auto;
+    display:block;
+    object-fit:contain;
+    mix-blend-mode:multiply;
+}
+
+.brands-logos img:hover{
+    transform: scale(1.08);
+}/* --- Mobile Layout Viewport (Max 768px) --- */
+@media (max-width: 768px) {
+  .brands {
+    flex-direction: column; /* Separates the section tracker header from the logo grid */
+    padding: 24px 12px; /* Tight, proportional padding to optimize screen height */
+    background-color: #f8f9fa; /* Matches the clean background tone of the screenshot */
+    gap: 16px;
+  }
+
+  /* Left Side Header Control */
+  .brands-title {
+    padding-right: 0;
+    border-right: none; /* Removes the desktop vertical separator line */
+    width: 100%;
+    text-align: center;
+    display: none; /* Optional: Hide or show depending on if you want the "BRANDS" text header visible on mobile */
+  }
+
+  .brands-title h3 {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+
+  /* Right Side Logo Grid Configuration */
+  .brands-logos {
+    display: grid;
+    /* Arranges the layout items in a multi-column fluid row format (4 columns) exactly like the mockup image */
+    grid-template-columns: repeat(4, 1fr); 
+    width: 100%;
+    margin-left: 0; /* Clears desktop offset rules */
+    gap: 12px; /* Uniform, tight spacing between items */
+    justify-items: center;
+    align-items: center;
+  }
+
+  /* Logo Images Adjustments */
+  .brands-logos img {
+    height: 32px; /* Significantly scales down the dimensions to fit clean row blocks perfectly */
+    width: auto;
+    max-width: 100%;
+  }
+
+  .brands-logos img:hover {
+    transform: none; /* Disables reactive scale translations on touch screen layouts */
+  }
+}
