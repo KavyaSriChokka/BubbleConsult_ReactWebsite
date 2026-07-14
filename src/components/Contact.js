@@ -12,11 +12,28 @@ function Contact() {
     e.preventDefault();
 
     if (!phone || !email || !message) {
+      alert("Please fill in all fields.");
       return;
     }
 
-    if (phone.length !== 10) {
+    // Phone validation
+    if (!/^\d{10}$/.test(phone)) {
       alert("Phone number must contain exactly 10 digits.");
+      return;
+    }
+
+    // Email validation
+    const emailRegex =
+      /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
+
+    if (!emailRegex.test(email)) {
+      alert("Please enter a valid email address.");
+      return;
+    }
+
+    // Message validation
+    if (message.trim().length < 10) {
+      alert("Message should contain at least 10 characters.");
       return;
     }
 

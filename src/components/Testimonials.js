@@ -1,10 +1,8 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "./Testimonials.css";
 import thumbsup from "../assests/images/testimony.png";
 
-function Testimonials() {
-    // Array holding four separate testimonial records
-    const testimonialData = [
+const testimonialData = [
         {
             text: "We achieved incredible business growth after working with Bubble Consult. Their consulting services exceeded our expectations.",
             author: "David Wilson"
@@ -23,8 +21,29 @@ function Testimonials() {
         }
     ];
 
+function Testimonials() {
+    // Array holding four separate testimonial records
+    
+
     // State management tracking the active slider item
     const [currentIndex, setCurrentIndex] = useState(0);
+    const [animate, setAnimate] = useState(true);
+        // Auto-scroll every 5 seconds
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setAnimate(false);
+
+            setTimeout(() => {
+                setCurrentIndex((prevIndex) =>
+                    prevIndex === testimonialData.length - 1 ? 0 : prevIndex + 1
+                );
+                setAnimate(true);
+            }, 500); // Animation duration
+
+        }, 5000);
+
+        return () => clearInterval(interval);
+    }, []);
 
     const handlePrev = () => {
         setCurrentIndex((prevIndex) => 
@@ -58,7 +77,7 @@ function Testimonials() {
                             &#10094;
                         </button>
 
-                        <div className="testimonial-card">
+                        <div className={`testimonial-card ${animate ? "slide-in" : "slide-out"}`}>
                             <p>{testimonialData[currentIndex].text}</p>
                             <h4>- {testimonialData[currentIndex].author}</h4>
                         </div>
